@@ -1,0 +1,47 @@
+.background{
+    background-color: #1e005f;
+}
+
+.carousel-inner > .item > img,
+  .carousel-inner > .item > a > img {
+      width: 60%;
+      margin: auto;
+  }
+
+
+  
+    .grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto 50px;
+}
+
+.Genre {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1e005f;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.Genre:hover {
+  transform: scale(1.05);
+  background: #1e005f;
+}
+
+.Genre img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.Genre span {
+  color: white;
+  font-weight: bold;
+}
+
